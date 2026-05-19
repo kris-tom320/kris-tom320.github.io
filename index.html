@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Atticus Chen — Growth product intern focused on AI products and cross-border markets.">
+    <title>Atticus Chen — Growth × AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 2.236L19.764 8 12 11.764 4.236 8 12 4.236zM4 9.618l7 3.5v7.764l-7-3.5V9.618zm9 11.264v-7.764l7-3.5v7.764l-7 3.5z"/>
+                </svg>
+                Atticus
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                <li><a href="#" data-tile-trigger="about" data-i18n="nav.about">About</a></li>
+                <li><a href="#" data-tile-trigger="experience" data-i18n="nav.experience">Experience</a></li>
+                <li><a href="#" data-tile-trigger="focus" data-i18n="nav.focus">Focus</a></li>
+                <li><a href="#" data-tile-trigger="campus" data-i18n="nav.campus">Campus</a></li>
+                <li><a href="#" data-tile-trigger="contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                    <span class="lang-option lang-zh">中</span>
+                    <span class="lang-divider">/</span>
+                    <span class="lang-option lang-en active">EN</span>
+                </button>
+                <button class="nav-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page" id="home">
+        <section class="hero hero-compact">
+            <div class="hero-bg">
+                <div class="hero-orb hero-orb-1"></div>
+                <div class="hero-orb hero-orb-2"></div>
+                <div class="hero-orb hero-orb-3"></div>
+            </div>
+            <div class="hero-content">
+                <p class="hero-eyebrow fade-up" data-delay="0" data-i18n="hero.eyebrow">Hello, I'm Atticus</p>
+                <h1 class="hero-title">
+                    <span class="line fade-up" data-delay="100" data-i18n="hero.title1">Build for growth,</span>
+                    <span class="line gradient-text fade-up" data-delay="200" data-i18n="hero.title2">powered by AI.</span>
+                </h1>
+                <p class="hero-subtitle fade-up" data-delay="400" data-i18n-html="hero.subtitle">
+                    Growth product intern · AI power user · cross-border explorer.
+                </p>
+            </div>
+        </section>
+
+        <section class="tiles" id="tiles" aria-label="Sections">
+            <div class="tiles-grid">
+                <button class="tile tile-about fade-up" data-tile-id="about" data-delay="700" aria-label="Open About">
+                    <div class="tile-bg"></div>
+                    <div class="tile-overlay"></div>
+                    <div class="tile-info">
+                        <p class="tile-eyebrow" data-i18n="tile.about.eyebrow">About</p>
+                        <h2 class="tile-title" data-i18n="tile.about.title">The story</h2>
+                        <p class="tile-sub" data-i18n="tile.about.sub">21 · Materials → Product</p>
+                    </div>
+                    <span class="tile-arrow" aria-hidden="true">→</span>
+                </button>
+
+                <button class="tile tile-experience fade-up" data-tile-id="experience" data-delay="800" aria-label="Open Experience">
+                    <div class="tile-bg"></div>
+                    <div class="tile-overlay"></div>
+                    <div class="tile-info">
+                        <p class="tile-eyebrow" data-i18n="tile.experience.eyebrow">Experience</p>
+                        <h2 class="tile-title" data-i18n="tile.experience.title">ZMO.AI · Yuedongquan</h2>
+                        <p class="tile-sub" data-i18n="tile.experience.sub">Real metrics, real outcomes.</p>
+                    </div>
+                    <span class="tile-arrow" aria-hidden="true">→</span>
+                </button>
+
+                <button class="tile tile-focus fade-up" data-tile-id="focus" data-delay="900" aria-label="Open Focus">
+                    <div class="tile-bg"></div>
+                    <div class="tile-overlay"></div>
+                    <div class="tile-info">
+                        <p class="tile-eyebrow" data-i18n="tile.focus.eyebrow">Focus</p>
+                        <h2 class="tile-title" data-i18n="tile.focus.title">Where I live</h2>
+                        <p class="tile-sub" data-i18n="tile.focus.sub">AI · Global · Growth</p>
+                    </div>
+                    <span class="tile-arrow" aria-hidden="true">→</span>
+                </button>
+
+                <button class="tile tile-stats fade-up" data-tile-id="stats" data-delay="1000" aria-label="Open Numbers">
+                    <div class="tile-bg"></div>
+                    <div class="tile-overlay"></div>
+                    <div class="tile-info">
+                        <p class="tile-eyebrow" data-i18n="tile.stats.eyebrow">By the numbers</p>
+                        <h2 class="tile-title" data-i18n="tile.stats.title">Compounding results</h2>
+                        <p class="tile-sub" data-i18n="tile.stats.sub">$8K · 156.9% · $31K</p>
+                    </div>
+                    <span class="tile-arrow" aria-hidden="true">→</span>
+                </button>
+
+                <button class="tile tile-campus fade-up" data-tile-id="campus" data-delay="1100" aria-label="Open Campus">
+                    <div class="tile-bg"></div>
+                    <div class="tile-overlay"></div>
+                    <div class="tile-info">
+                        <p class="tile-eyebrow" data-i18n="tile.campus.eyebrow">Campus</p>
+                        <h2 class="tile-title" data-i18n="tile.campus.title">Beyond the resume</h2>
+                        <p class="tile-sub" data-i18n="tile.campus.sub">Leadership in action</p>
+                    </div>
+                    <span class="tile-arrow" aria-hidden="true">→</span>
+                </button>
+
+                <button class="tile tile-contact fade-up" data-tile-id="contact" data-delay="1200" aria-label="Open Contact">
+                    <div class="tile-bg"></div>
+                    <div class="tile-overlay"></div>
+                    <div class="tile-info">
+                        <p class="tile-eyebrow" data-i18n="tile.contact.eyebrow">Contact</p>
+                        <h2 class="tile-title" data-i18n="tile.contact.title">Let's build</h2>
+                        <p class="tile-sub" data-i18n="tile.contact.sub">Open to internships</p>
+                    </div>
+                    <span class="tile-arrow" aria-hidden="true">→</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer footer-mini">
+        <div class="footer-mini-inner">
+            <span data-i18n="footer.copy">© 2026 Atticus Chen. All rights reserved.</span>
+            <span class="footer-dot">·</span>
+            <span data-i18n="footer.made">Made in Nanchang</span>
+        </div>
+    </footer>
+
+    <div class="detail" id="detail" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="detail-clone" id="detailClone"></div>
+        <button class="detail-close" id="detailClose" aria-label="Close">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="6"></line>
+            </svg>
+        </button>
+        <div class="detail-content" id="detailContent"></div>
+    </div>
+
+    <script src="scripts/i18n.js"></script>
+    <script src="scripts/modal.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
